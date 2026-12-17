@@ -1,4 +1,4 @@
-<img width="973" height="488" alt="image" src="https://github.com/user-attachments/assets/07883e58-d720-4b3e-870b-614c703ede83" /># # Hotel Brisas del Este - Reservas (frmReservas)
+## Hotel Brisas del Este - Reservas (frmReservas)
 
 **Nombre:** Adonis Alburquerque  
 **Matrícula:** 2025-3296  
