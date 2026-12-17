@@ -34,11 +34,11 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para gestionar y 
   - Acumulado final: **2 reservas, ingresos RD$ 21,712.00**
 
 ## Capturas
-![Primera reserva - Habitación 101 Sencilla](<img width="973" height="488" alt="Caso 1" src="https://github.com/user-attachments/assets/ad591a88-f2a9-4157-91d1-b9c0585c50cf" />
+![Primera reserva - Habitación 101 Sencilla](Caso1.png
 )
-![Segunda reserva y acumulado - Habitación 105 Doble](<img width="1026" height="489" alt="Caso 2" src="https://github.com/user-attachments/assets/5903a24d-40f3-428f-a26d-9876e747b81d" />
+![Segunda reserva y acumulado - Habitación 105 Doble](Caso2.png
 )
 
-![Confirmación al salir](<img width="1029" height="511" alt="Salir" src="https://github.com/user-attachments/assets/19cca1e8-f8a6-47f6-a11b-c3ccf734f54d" />
+![Confirmación al salir](Salir.png
 )
 
