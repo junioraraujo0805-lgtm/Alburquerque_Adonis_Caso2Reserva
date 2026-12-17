@@ -1,4 +1,3 @@
-<img width="973" height="488" alt="Caso 1" src="https://github.com/user-attachments/assets/81a291c9-f989-4ce1-a9a3-09d96fba2aae" />
 ## Hotel Brisas del Este - Reservas (frmReservas)
 
 **Nombre:** Adonis Alburquerque  
